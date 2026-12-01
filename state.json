@@ -3,8 +3,8 @@
   "paused": true,
   "paused_at": "2026-11-19",
   "lock": {
-    "day": "2026-11-30",
-    "baseline": 95102.66,
+    "day": "2026-12-01",
+    "baseline": 95265.51,
     "cycles": 0,
     "reentry": false,
     "closed": [],
