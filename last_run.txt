@@ -1,4 +1,4 @@
-run_utc=2026-12-03 21:44
+run_utc=2026-12-04 11:12
 last_bar=2026-12-03
 mode=full_scan
 crosscheck_ok=3/3
@@ -11,5 +11,5 @@ earnings_blocked=0
 earnings_no_data=0
 open_slots_used=0/18
 paused=True
-drawdown_pct=4.97
+drawdown_pct=5.00
 signals_sent=0
