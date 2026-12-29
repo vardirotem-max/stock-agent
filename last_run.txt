@@ -1,9 +1,9 @@
-run_utc=2026-12-25 02:44
-last_bar=2026-12-24
+run_utc=2026-12-29 04:23
+last_bar=2026-12-28
 mode=full_scan
 crosscheck_ok=3/3
 regime_ok=True
-technical_candidates=2
+technical_candidates=4
 analyst_checked=0
 analyst_no_data=0
 analyst_rejected=0
